@@ -15,14 +15,14 @@
   .lead { color:var(--sub); margin:0 0 28px; font-size:16px; }
   ul { list-style:none; padding:0; margin:0; border-top:1px solid var(--line); }
   li { border-bottom:1px solid var(--line); }
-  a.doc { display:flex; gap:16px; align-items:center; padding:18px 4px; color:inherit; text-decoration:none; }
+  a.doc { display:flex; gap:16px; align-items:flex-start; padding:18px 4px; color:inherit; text-decoration:none; }
   a.doc:hover { background:var(--soft); }
   a.doc:focus-visible { background:var(--soft); outline:3px solid var(--brand); outline-offset:-3px; }
-  .no { flex:0 0 40px; height:40px; border-radius:8px; background:var(--soft); color:var(--brand); font-weight:700; display:flex; align-items:center; justify-content:center; }
-  .txt { flex:1 1 auto; min-width:0; }
+  .no { flex:0 0 40px; height:40px; margin-top:-6px; border-radius:8px; background:var(--soft); color:var(--brand); font-weight:700; display:flex; align-items:center; justify-content:center; }
+  .txt { flex:1 1 0; min-width:0; }
   .name { font-weight:700; font-size:17px; display:block; }
   .desc { color:var(--sub); font-size:14px; display:block; }
-  .meta { flex:0 0 auto; color:var(--sub); font-size:13px; white-space:nowrap; }
+  .meta { flex:0 0 auto; color:var(--sub); font-size:13px; line-height:27px; white-space:nowrap; }
   .note { margin-top:28px; padding:16px; background:var(--soft); border-radius:8px; color:var(--sub); font-size:14px; }
   .note p { margin:0 0 6px; }
   .note p:last-child { margin:0; }
